@@ -1,0 +1,7 @@
+tensorflow 
+fastapi
+streamlit
+requests
+numpy 
+pandas
+uvicorn
